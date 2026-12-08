@@ -1,0 +1,16 @@
+{
+  "modelPath": "./models/batiklens_web_uint8.tflite",
+  "confidenceThreshold": 0.60,
+  "scanIntervalMs": 650,
+  "smoothingWindow": 5,
+  "cropRatio": 0.70,
+  "inputSize": 224,
+  "labels": [
+    "kawung",
+    "truntum",
+    "megamendung",
+    "sidomukti",
+    "parang",
+    "dayak"
+  ]
+}
